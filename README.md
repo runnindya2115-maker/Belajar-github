@@ -11,3 +11,6 @@ Aku sedang belajar Linux dan Bash.
 - [x] Membuat commit pertama
 - [ ] Menghubungkan ke GitHub
 
+- Sebenarnya aku menyukaimu bebee. 
++ Namun, hati ini juga perlu penyelesaian yang indah
+% Cukupkan semuanya aku cukup hanya kamu saja selamanya
